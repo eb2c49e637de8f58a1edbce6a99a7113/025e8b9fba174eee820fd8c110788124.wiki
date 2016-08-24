@@ -1,6 +1,6 @@
 Welcome to the wiki!
 
-Unfortunately, you cannot access or be able to no what we are talking about to each other unless given authorisation from the Supreme Emperor. 
+Unfortunately, you cannot access or be able to know what we are talking about to each other unless given authorisation from the Supreme Emperor. 
 
 We thank you for your interest, and we bid you a good day. 
 
